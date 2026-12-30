@@ -1,0 +1,9 @@
+{
+  "postgres_image": "postgres:18",
+  "pool_per_process": 10,
+  "latency": { "rate": 200, "seconds": 8, "warm": 2, "rounds": 5, "hop_delay_us": 1000 },
+  "direct": { "clients": 100, "seconds": 8, "warm": 2, "rounds": 5 },
+  "leak": { "rate": 100, "seconds": 60, "leak_kb": 512, "memory": "512m", "recs_timeout_ms": 100, "rounds": 3 },
+  "hang": { "rate": 50, "seconds": 8, "hang_ms": 3000, "recs_timeout_ms": 100 },
+  "kill": { "clients": 32, "kills": 20 }
+}
